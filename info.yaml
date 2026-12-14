@@ -2,7 +2,7 @@ yaml_version: 6
 
 project:
   title:        "Seleccion y Distribucion MUX-DEMUX"
-  author:       "Cristian Alexis"
+  author:       "khaled"
   discord:      ""
   description:  "Sistema de seleccion de 4 entradas y distribucion hacia 4 salidas habilitado por pulsador"
   language:     "Verilog"
